@@ -1,0 +1,4 @@
+COMPONENT=Task1AppC
+CFLAGS+= -DPRINTF_BUFFER_SIZE=129
+include $(TINYOS_ROOT_DIR)/Makefile.include
+CFLAGS += -I$(TINYOS_ROOT_DIR)/tos/lib/printf
